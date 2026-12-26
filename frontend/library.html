@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https: http://localhost:3000; frame-src https:; base-uri 'self'; object-src 'none'">
+<title>Library · Mega Academy</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="index.html">Mega Academy</a><nav aria-label="Main"><a href="index.html">Home</a><a href="library.html" aria-current="page">Library</a><a href="quiz.html">Quizzes</a><a href="help.html">Get help</a><a href="account.html">My account</a></nav></div></header>
+<main>
+<div class="wrap"><h1>Resource library</h1>
+<form id="filters" class="row">
+<label>Level<select name="level"><option value="">All levels</option></select></label>
+<label>Subject<select name="subject"><option value="">All subjects</option></select></label>
+<label>Type<select name="type"><option value="">All types</option></select></label>
+</form><div id="notice" class="notice" role="status" hidden></div><div id="list" class="grid" aria-live="polite"></div></div>
+</main>
+<footer><div class="wrap">Mega Academy · Remedial, high school and freshman study help</div></footer>
+<script src="js/config.js"></script>
+<script src="js/common.js"></script>
+<script src="js/library.js"></script>
+</body>
+</html>
